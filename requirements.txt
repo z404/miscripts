@@ -1,0 +1,13 @@
+# Requirements for experiments/test_click.py and experiments/test_locate.py
+
+# Core automation libraries
+pyautogui>=0.9.54
+
+# Window management (cross-platform)
+pygetwindow>=0.0.9
+
+# Computer vision for image detection
+opencv-python>=4.8.0
+
+# Numerical computing (required by opencv-python)
+numpy>=1.24.0
